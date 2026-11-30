@@ -83,12 +83,14 @@ and [report back](https://community.openhab.org/t/panasonic-comfort-cloud-bindin
 
 * CS-MTZ16WKE
 * CS-HZ35XKE
+* CS-HZ35YKR
 * CS-NZ9SKE with CZ-TACG1 dongle
 * CS-TZ20WKEW
 * CS-TZ25WKEW & CU-3Z68TBE (multisplit: 3 indoor units with 1 outdoor unit)
 * CS-TZ35WKEW & CU-TZ35WKE
 * CS-TZ42WKEW
 * CS-Z20XKEW (multi-split)
+* CS-Z25AKRW (multi-split)
 * CS-Z25TKEA
 * CS-Z25VKEW
 * CS-Z35ZKEW
@@ -98,6 +100,7 @@ and [report back](https://community.openhab.org/t/panasonic-comfort-cloud-bindin
 * CS-Z42VKEW
 * CS-Z50VKEW
 * CU-5Z90TBE (multi-split)
+* S-100PE4R & U-100PZ4R5 (ducted) with CZ-RTC6WBLW2 wired controller. Eco mode (quiet/powerful) and air swing are not supported by this unit
 
 > Air-to-water pumps are currently *not* supported.
 
